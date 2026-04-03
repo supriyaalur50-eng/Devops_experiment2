@@ -31,6 +31,6 @@
                         <redirectTestOutputToFile>false</redirectTestOutputToFile>
                     </configuration>
                 </plugin>
-        </plugins>
-    </build>
+           </plugins>
+      </build>
 </project>
